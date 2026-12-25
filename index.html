@@ -37,7 +37,7 @@ pucit:{n:"PUCIT",c:"Punjab University",t:"PU admission test",tt:100,w:[0,75,25],
 lums:{n:"LUMS",c:"SBASSE",t:"LCAT, SAT or ACT",d:"Apply by 27 Jan 2027, 5 pm. SAT by 6 Mar. LCAT 21 Mar (tentative)",end:"2027-01-27",
  tip:"Admission is a holistic review, so there is no merit formula or chance estimate. Ask for teacher evaluations early.",url:"https://admission.lums.edu.pk/critical-dates-all-programmes"}};
 // Paste your Google Apps Script web app link between the quotes.
-const REVIEW_API="";
+const REVIEW_API="https://script.google.com/macros/s/YOUR-ID/exec";
 const main=document.querySelector("main"),h=location.hash.slice(1),id=Object.hasOwn(U,h)?h:"";
 const get=k=>{try{return JSON.parse(localStorage.getItem(k))||{}}catch(e){return{}}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 document.querySelector("nav").innerHTML='<b>Merit Hub</b><a href="#home">Compare</a>'+Object.keys(U).map(k=>`<a href="#${k}"${k===id?' aria-current="page"':''}>${U[k].n}</a>`).join("")+`<a href="#reviews"${h==="reviews"?' aria-current="page"':''}>Reviews</a>`;
